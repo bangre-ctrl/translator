@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papua Translator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <h1>🌴 Indonesia ⇄ Papua Translator</h1>
+    <button id="themeBtn">🌙</button>
+  </div>
+
+  <div class="card">
+    <div class="langs">
+      <span>Indonesia</span>
+      <button id="swapBtn">⇄</button>
+      <span>Papua</span>
+    </div>
+
+    <div class="panes">
+      <textarea id="input" placeholder="Tulis bahasa Indonesia..."></textarea>
+      <textarea id="output" readonly placeholder="Hasil terjemahan..."></textarea>
+    </div>
+
+    <div class="actions">
+      <button id="copyBtn">📋 Copy</button>
+      <button id="clearBtn">🗑 Clear</button>
+    </div>
+
+    <div class="count">
+      <span id="counter">0 karakter</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Riwayat</h3>
+    <ul id="history"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
